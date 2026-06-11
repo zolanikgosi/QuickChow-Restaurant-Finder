@@ -1,0 +1,47 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/info_window_bg"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/title"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="#2E5339"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content" />
+
+    <!-- Cuisine -->
+    <TextView
+        android:id="@+id/cuisine_text"
+        android:textSize="14sp"
+        android:textColor="#555555"
+        android:layout_marginTop="4dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Image -->
+    <ImageView
+        android:id="@+id/image"
+        android:layout_width="220dp"
+        android:layout_height="130dp"
+        android:scaleType="centerCrop"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/image_frame"
+        android:clipToOutline="true" />
+
+    <!-- Rating -->
+    <RatingBar
+        android:id="@+id/rating_bar"
+        style="?android:attr/ratingBarStyleSmall"
+        android:numStars="5"
+        android:stepSize="0.5"
+        android:progressTint="#FFB347"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:isIndicator="true"
+    android:layout_marginTop="8dp" />
+</LinearLayout>

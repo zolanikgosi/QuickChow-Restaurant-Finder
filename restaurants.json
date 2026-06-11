@@ -1,0 +1,145 @@
+[
+  {
+    "id": "r1",
+    "name": "Ubuntu Grill",
+    "category": "African",
+    "rating": 4.5,
+    "address": "Pretoria",
+    "opens": "11:00",
+    "closes": "22:00",
+    "lat": -25.7479,
+    "lng": 28.2293
+  },
+  {
+    "id": "r2",
+    "name": "Trattoria Milano",
+    "category": "Italian",
+    "rating": 4.6,
+    "address": "Johannesburg",
+    "opens": "12:00",
+    "closes": "23:00",
+    "lat": -26.2041,
+    "lng": 28.0473
+  },
+  {
+    "id": "r3",
+    "name": "Sakura Asian Fusion",
+    "category": "Asian",
+    "rating": 4.5,
+    "address": "Sandton",
+    "opens": "12:00",
+    "closes": "22:30",
+    "lat": -26.1076,
+    "lng": 28.0567
+  },
+  {
+    "id": "r4",
+    "name": "Braam Bistro",
+    "category": "Contemporary",
+    "rating": 4.3,
+    "address": "Braamfontein",
+    "opens": "10:00",
+    "closes": "22:00",
+    "lat": -26.1957,
+    "lng": 28.0335
+  },
+  {
+    "id": "r5",
+    "name": "Maboneng Kitchen",
+    "category": "Street Food",
+    "rating": 4.4,
+    "address": "Maboneng",
+    "opens": "11:00",
+    "closes": "23:00",
+    "lat": -26.2044,
+    "lng": 28.0580
+  },
+  {
+    "id": "r6",
+    "name": "Carlton Rooftop Café",
+    "category": "Cafe",
+    "rating": 4.2,
+    "address": "Johannesburg",
+    "opens": "08:00",
+    "closes": "20:00",
+    "lat": -26.2057,
+    "lng": 28.0474
+  },
+  {
+    "id": "r7",
+    "name": "Market Street Deli",
+    "category": "Deli",
+    "rating": 4.1,
+    "address": "CBD",
+    "opens": "09:00",
+    "closes": "21:00",
+    "lat": -26.2031,
+    "lng": 28.0419
+  },
+  {
+    "id": "r8",
+    "name": "Gandhi Square Curry House",
+    "category": "Indian",
+    "rating": 4.6,
+    "address": "CBD",
+    "opens": "11:00",
+    "closes": "22:30",
+    "lat": -26.2050,
+    "lng": 28.0435
+  },
+  {
+    "id": "r9",
+    "name": "Marshalltown Steakhouse",
+    "category": "Steakhouse",
+    "rating": 4.5,
+    "address": "Marshalltown",
+    "opens": "12:00",
+    "closes": "23:00",
+    "lat": -26.2069,
+    "lng": 28.0392
+  },
+  {
+    "id": "r10",
+    "name": "Jeppestown BBQ",
+    "category": "Grill",
+    "rating": 4.3,
+    "address": "Jeppestown",
+    "opens": "12:00",
+    "closes": "22:00",
+    "lat": -26.2050,
+    "lng": 28.0605
+  },
+  {
+    "id": "r11",
+    "name": "Spur Steak Ranches",
+    "category": "Steakhouse",
+    "rating": 4.2,
+    "address": "Sandton City",
+    "opens": "10:00",
+    "closes": "22:00",
+    "lat": -26.1070,
+    "lng": 28.0530
+  },
+  {
+    "id": "r12",
+    "name": "Mugg & Bean",
+    "category": "Cafe",
+    "rating": 4.3,
+    "address": "Rosebank",
+    "opens": "07:00",
+    "closes": "21:00",
+    "lat": -26.1450,
+    "lng": 28.0430
+  },
+  {
+    "id": "r13",
+    "name": "Kauai",
+    "category": "Healthy",
+    "rating": 4.4,
+    "address": "Melrose Arch",
+    "opens": "07:30",
+    "closes": "19:00",
+    "lat": -26.1300,
+    "lng": 28.0600
+  }
+]

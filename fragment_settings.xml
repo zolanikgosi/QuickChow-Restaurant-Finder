@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/retro_background"
+    android:id="@+id/settings_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".ui.SettingsFragment">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- User card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardUser"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/dark_teal"
+            android:padding="12dp"
+            android:layout_marginBottom="20dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="6dp">
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:padding="16dp"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/imgUserAvatar"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_person"
+
+                    android:contentDescription="User avatar" />
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_marginStart="16dp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/tvUserName"
+                        android:text="Full Name"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_dark"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:id="@+id/tvUserEmail"
+                        android:text="email@example.com"
+                        android:textSize="14sp"
+                        android:layout_marginTop="4dp"
+                        android:textColor="@color/text_dark"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:id="@+id/tvMemberSince"
+                        android:text="Member since: October 2025"
+                        android:textSize="12sp"/>
+                </LinearLayout>
+
+                <ImageButton
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:id="@+id/btnEditProfile"
+                    android:src="@drawable/edit"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Edit profile"
+                    android:layout_gravity="center_vertical"/>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Settings options -->
+        <TextView
+            android:id="@+id/tvPreferences"
+            android:text="Preferences"
+            android:textAllCaps="true"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Toggle Notifications -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <TextView
+                android:id="@+id/tvNotifications"
+                android:text="Enable push notifications"
+                android:layout_weight="1"
+                android:layout_width="3dp"
+                android:textColor="@color/text_dark"
+                android:layout_height="wrap_content"/>
+            <Switch
+                android:id="@+id/switch_push"
+                android:thumbTint="@color/dark_teal"
+                android:trackTint="@color/accent_mint"
+                android:layout_width="46dp"
+                android:layout_height="50dp"/>
+        </LinearLayout>
+
+        <!-- Language selector -->
+        <LinearLayout
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvAppLanguage"
+                android:text="App language"
+                android:layout_weight="1"
+                android:layout_width="3dp"
+                android:textColor="@color/text_dark"
+                android:layout_height="wrap_content"/>
+
+            <Spinner
+                android:id="@+id/spinner_language"
+                android:popupBackground="@color/dark_teal"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:entries="@array/languages_array"/>
+        </LinearLayout>
+
+        <!-- Theme selector -->
+        <LinearLayout
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvAppTheme"
+                android:text="App theme"
+                android:layout_weight="1"
+                android:layout_width="3dp"
+                android:textColor="@color/text_dark"
+                android:layout_height="wrap_content"/>
+
+            <Spinner
+                android:id="@+id/spinner_theme"
+                android:popupBackground="@color/dark_teal"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+
+        <!-- Search radius -->
+        <TextView
+            android:id="@+id/tvSearchRadius"
+            android:text="Search radius (km)"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/text_dark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <SeekBar
+            android:id="@+id/seekbar_radius"
+            android:max="20"
+            android:progress="5"
+            android:progressTint="@color/dark_teal"
+            android:thumbTint="@color/accent_teal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvRadiusValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5 km"
+            android:textColor="@color/text_dark"
+            android:layout_marginTop="4dp"/>
+
+
+        <!-- Logout -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:text="Logout"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/dark_teal"
+            android:textColor="@color/text_dark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
